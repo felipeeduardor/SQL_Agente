@@ -1,0 +1,14 @@
+
+CREATE TABLE prd (
+    id SERIAL PRIMARY KEY,
+    num_prd INTEGER NOT NULL,
+    prd VARCHAR(50) NOT NULL
+);
+
+
+CREATE TABLE sdo_prd (
+    id SERIAL PRIMARY KEY,
+    num_prd INTEGER NOT NULL,
+    saldo_prd DECIMAL(10,2) NOT NULL,
+    prd VARCHAR(50) NOT NULL
+);
